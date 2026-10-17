@@ -262,6 +262,11 @@
         .card.tall .thumb img{object-position:center}
         .card.tall .card-body{justify-content:center;padding:24px}
 
+        .card.wide{flex-direction:row}
+        .card.wide .thumb{width:50%;flex-shrink:0;aspect-ratio:16/10}
+        .card.wide .thumb img{object-position:center}
+        .card.wide .card-body{justify-content:center;padding:28px}
+
         /* =========================
            PENDIDIKAN
         ========================= */
@@ -353,6 +358,8 @@
             .hero-sub{font-size:17px}
             .web-grid,.creative-grid{grid-template-columns:1fr}
             .skills{padding:24px}
+            .card.wide{flex-direction:column}
+            .card.wide .thumb{width:100%}
             .card.tall .thumb{width:42%}
             .card.tall .card-body{padding:16px}
             .edu-card{height:130px;padding:16px}
@@ -621,6 +628,19 @@
                 </a>
 
             </div>
+
+            <h3 class="sub-title">Content Creator</h3>
+            <a class="card wide" href="https://www.tiktok.com/@b1ntangz" target="_blank" rel="noopener noreferrer">
+                <div class="thumb">
+                    <img src="edit.png" alt="Portofolio Content Creator" loading="lazy">
+                    <span class="badge">TikTok</span>
+                </div>
+                <div class="card-body">
+                    <h4>Content Creator</h4>
+                    <p>Beberapa hasil editing video yang saya kerjakan dapat dilihat melalui TikTok @b1ntangz sebagai bagian dari portofolio dan proses berkarya saya.</p>
+                    <span class="card-link">Lihat TikTok</span>
+                </div>
+            </a>
         </div>
     </section>
 
